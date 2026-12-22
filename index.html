@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <base href="./">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ระบบจัดการ Soulmet">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#FFF3FA">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Soulmet">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="manifest" href="manifest.json">
+  <title>Soulmet ERP</title>
+  <style>
+    body { background: #FFF3FA }
+    #loading { position: fixed; inset: 0; display: grid; place-items: center; font: 700 40px system-ui; color: #F93C95 }
+      #demo-bar { position: fixed; inset: 0 0 auto; height: 36px; display: flex; gap: 8px; align-items: center;
+      justify-content: center; background: #E9FCA5; color: #2B2229; font: 13px system-ui; z-index: 9; white-space: nowrap }
+    #demo-bar button { border: 0; background: none; color: #C9186B; font: 600 13px system-ui; padding: 8px; cursor: pointer }
+    #app { position: fixed; inset: 36px 0 0 }
+    @media (max-width: 430px) { #demo-bar, #demo-bar button { font-size: 11px } #demo-bar { gap: 0 } }
+  </style>
+</head>
+<body>
+  <div id="demo-bar">เว็บทดลอง ข้อมูลเก็บในเครื่องนี้เท่านั้น อย่ากรอกข้อมูลจริง
+    <button id="demo-reset" type="button">ล้างข้อมูล</button></div>
+  <div id="app"></div>
+  <script src="demo.js"></script>
+  <div id="loading" role="status" aria-label="กำลังโหลด">soulmet</div>
+  <script>addEventListener('flutter-first-frame', () => document.getElementById('loading').remove())</script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
